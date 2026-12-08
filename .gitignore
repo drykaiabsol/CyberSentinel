@@ -1,0 +1,6 @@
+# Fichiers non suivis
+*.o
+*.out
+cybersentinel
+build/
+.vscode/
