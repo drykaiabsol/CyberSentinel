@@ -3,4 +3,4 @@
 *.out
 cybersentinel
 build/
-.vscode/
+.vscode/build/
